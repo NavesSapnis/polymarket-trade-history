@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="52" viewBox="0 0 246 52" role="img" aria-labelledby="title">
+  <title id="title">Download Chrome extension ZIP</title>
+  <defs>
+    <linearGradient id="blue" x2="1" y2="1">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1645c5"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="245" height="51" rx="12" fill="url(#blue)" stroke="#659aff"/>
+  <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 15v15m-6-6 6 6 6-6M19 31v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4"/>
+  </g>
+  <rect x="177" y="13" width="53" height="26" rx="6" fill="#102c85" fill-opacity=".58"/>
+  <g fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="54" y="33" font-size="21">Download</text>
+    <text x="204" y="31" font-size="14" text-anchor="middle" letter-spacing="1">ZIP</text>
+  </g>
+</svg>

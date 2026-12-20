@@ -2,7 +2,11 @@
 
 **See how a trader built a position, what they sold, and what they still hold.** This Chrome extension adds a **History** tab next to **Positions** and **Activity** on public Polymarket profiles.
 
-[Download ZIP](https://github.com/NavesSapnis/polymarket-trade-history/archive/refs/heads/main.zip) · [Install in Chrome](#install-in-chrome) · [How to read a trade](#how-to-read-a-trade) · [Data and privacy](#data-and-privacy)
+<p align="center">
+  <a href="https://github.com/NavesSapnis/polymarket-trade-history/releases/latest/download/Polymarket-Trade-History.zip"><img src="docs/download.svg" width="246" height="52" alt="Download the latest Chrome extension (ZIP)"></a>
+  <br>
+  <sub>Chrome extension only · <a href="#install-in-chrome">Installation guide</a> · <a href="https://github.com/NavesSapnis/polymarket-trade-history/releases/latest">Release notes</a></sub>
+</p>
 
 ![History tab with an expanded partial sale, a fully sold position and shares held to resolution](docs/history-demo.png)
 
@@ -32,9 +36,9 @@ The trader received $26 from the sale and still holds $36 worth of shares. Subtr
 
 ## Install in Chrome
 
-1. [Download the ZIP](https://github.com/NavesSapnis/polymarket-trade-history/archive/refs/heads/main.zip) and extract it, or clone this repository.
+1. [Download the latest extension ZIP](https://github.com/NavesSapnis/polymarket-trade-history/releases/latest/download/Polymarket-Trade-History.zip) and extract it into a dedicated folder.
 2. Open `chrome://extensions` in Chrome and enable **Developer mode**.
-3. Click **Load unpacked** and select the [`extension`](extension) folder inside the extracted project.
+3. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
 4. Open or reload a public Polymarket profile and select **History** next to **Activity**.
 
 Keep the extension folder in place. To update, replace the files, click **Reload** on the extension card in Chrome, then refresh the profile.
