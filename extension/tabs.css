@@ -1,0 +1,3 @@
+[data-pmh-hidden] {display:none!important}
+[data-pmh-active] > button:not(#pmh-tab) {opacity:.55}
+#pmh-tab[aria-pressed=true] {opacity:1;color:inherit}

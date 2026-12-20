@@ -1,0 +1,14 @@
+# Local files and exports
+*.zip
+*.tmp
+*.log
+*.png
+history.json
+.env*
+*.key
+*.pem
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
